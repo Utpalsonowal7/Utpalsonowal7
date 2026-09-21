@@ -1,7 +1,21 @@
 Hi there, I'm Utpal Sonowal
 
-# 💫 About Me:
-Backend-focused Full Stack Developer passionate about designing secure, scalable, and high-performance web applications.<br><br>I enjoy building REST APIs, authentication systems, databases, and developer-friendly tools using modern JavaScript and TypeScript technologies.<br><br>🚀 Currently building full-stack applications with **Next.js, Node.js, Express.js, PostgreSQL, Redis, and Docker**<br>- 🔐 Interested in backend engineering, authentication systems, REST APIs, and system design<br>- ⚡ Focused on writing clean, scalable, and performant code<br>- 📚 Currently learning **Docker, CI/CD, GitHub Actions, and system design**<br>- 🌱 Open to Full Stack and Backend Developer opportun
+About Me:
+Backend-focused Full Stack Developer passionate about designing secure, scalable, and high-performance web applications.
+
+I enjoy building REST APIs, authentication systems, databases, and developer-friendly tools using modern JavaScript and TypeScript technologies.
+
+Currently building full-stack applications with Next.js, Node.js, Express.js, PostgreSQL, Redis, Docker, and AI-powered features
+
+Interested in backend engineering, authentication systems, REST APIs, system design, and AI-powered applications
+
+Focused on writing clean, scalable, and performant code
+
+Exploring AI integration, LLM-powered features, RAG, and AI application development
+
+Currently learning Docker, CI/CD, GitHub Actions, AI engineering, and system design
+
+Open to Full Stack, Backend, and AI Application Developer opportunities
 
 
 ## 🌐 Socials:
