@@ -1,6 +1,5 @@
 Hi there, I'm Utpal Sonowal
 
-About Me:
 Backend-focused Full Stack Developer passionate about designing secure, scalable, and high-performance web applications.
 
 I enjoy building REST APIs, authentication systems, databases, and developer-friendly tools using modern JavaScript and TypeScript technologies.
