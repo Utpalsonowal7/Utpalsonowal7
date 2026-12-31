@@ -80,24 +80,6 @@ An AI-powered study assistant that lets users upload documents, ask questions an
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Utpalsonowal7&show_icons=true&theme=tokyonight&hide_border=true" alt="Utpal's GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Utpalsonowal7&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Utpalsonowal7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
 ## 🌐 Find me around the internet
 
 <p align="left">
