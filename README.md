@@ -38,6 +38,7 @@ const utpal = {
 
 
 
+
 \
 
 
@@ -48,10 +49,23 @@ const utpal = {
 
 
 
+
+
 \
 
 
-**Frontend & Infrastructure**
+**Frontend**
+
+
+
+
+
+\
+
+
+**DevOps & Tools**
+
+
 
 
 
@@ -65,7 +79,11 @@ const utpal = {
 
 \<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Utpalsonowal7&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Utpalsonowal7\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Utpalsonowal7&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Utpalsonowal7\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
 
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Utpalsonowal7&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Utpalsonowal7\&theme=tokyonight\&hide_border=true)" /> \</p>
+
 ### 🌐 Find me around the internet
+
+
 
 
 
@@ -74,4 +92,6 @@ const utpal = {
 
 ---
 
-*"Still learning. Still building. Still breaking things — occasionally on purpose."* 🚀
+\<p align="center">
+&#x20; \<i>"Still learning. Still building. Still breaking things — occasionally on purpose."\</i> 🚀
+\</p>
